@@ -1,0 +1,14 @@
+src/**
+test/**
+scripts/**
+docs/**
+node_modules/**
+tsconfig.json
+.gitignore
+package-lock.json
+dist/engine.cjs
+dist/advisories.cjs
+dist/path-model.cjs
+dist/workflows.cjs
+dist/registry.cjs
+**/*.vsix
